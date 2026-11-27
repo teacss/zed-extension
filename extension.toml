@@ -1,0 +1,11 @@
+id = "teacss-lsp"
+name = "TeaCSS Language Server"
+description = "Completions, hover, color previews, semantic highlighting, diagnostics, and references for TeaCSS utilities."
+version = "0.10.16"
+schema_version = 1
+authors = ["Billgo <hi@billgo.me>"]
+repository = "https://github.com/teacss/zed-extension"
+
+[language_servers.teacss]
+name = "teacss"
+languages = ["HTML", "Vue.js", "Svelte", "Astro", "JavaScript", "TypeScript", "TSX", "PHP", "CSS", "SCSS", "Less", "Markdown", "MDX"]
