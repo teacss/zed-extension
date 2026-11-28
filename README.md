@@ -124,7 +124,11 @@ The colors above are for dark themes. Zed rules do not change with the theme. Wi
 
 ## Development
 
-The extension is written in Rust with `zed_extension_api` 0.7.0 and compiles to WebAssembly. `rust-toolchain.toml` pins Rust 1.100.0 and the `wasm32-wasip2` target.
+The extension is written in Rust with `zed_extension_api` 0.7.0 and compiles to WebAssembly. It needs Rust 1.88 or later and the `wasm32-wasip2` target:
+
+```bash
+rustup target add wasm32-wasip2
+```
 
 Before you open a pull request, run these checks:
 

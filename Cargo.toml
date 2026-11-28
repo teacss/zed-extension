@@ -2,7 +2,7 @@
 name = "teacss-zed"
 version = "0.10.16"
 edition = "2024"
-rust-version = "1.100.0"
+rust-version = "1.88"
 publish = false
 description = "Zed extension for the TeaCSS language server"
 license = "MIT"
